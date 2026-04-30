@@ -1,6 +1,18 @@
 ---
 name: product-judgment
-description: Audit any software product, feature, or idea against the three pillars that decide whether building it is worth the effort: a defined user outcome, a clear discovery-to-dollar path, and a credible reason for users to come back. Use this skill whenever the user asks to validate a product idea, audit a feature, sanity-check what they're building, decide if something is worth shipping, evaluate a PRD or pitch, find the weak spot in their funnel, figure out monetization, check if users will retain, or ask any variant of "is this worth building" / "should I build this" / "what's missing in my product" / "will this make money" / "will people come back". Trigger this even when the user phrases it casually, mentions an early prototype, shares a landing page, or describes a feature they just shipped. In an era where AI lets anyone ship in days, this skill is the judgment layer that separates products from demos.
+description: >
+  Audit any software product, feature, or idea against the three pillars that
+  decide whether building it is worth the effort: a defined user outcome, a clear
+  discovery-to-dollar path, and a credible reason for users to come back. Use this
+  skill whenever the user asks to validate a product idea, audit a feature,
+  sanity-check what they're building, decide if something is worth shipping,
+  evaluate a PRD or pitch, find the weak spot in their funnel, figure out
+  monetization, check if users will retain, or ask any variant of "is this worth
+  building" / "should I build this" / "what's missing in my product" / "will this
+  make money" / "will people come back". Trigger this even when the user phrases
+  it casually, mentions an early prototype, shares a landing page, or describes a
+  feature they just shipped. In an era where AI lets anyone ship in days, this
+  skill is the judgment layer that separates products from demos.
 ---
 
 # Product Judgment
